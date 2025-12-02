@@ -1,0 +1,37 @@
+[project]
+name = "meshy"
+description = "ComfyUI-Meshy is a 3D generation extension based on Meshy AI API. It provides Text-to-3D and Image-to-3D capabilities within ComfyUI, allowing you to generate 3D models directly from text prompts or images. Supports multiple AI models (Meshy-4, Meshy-5, Meshy-6) with customizable topology, polygon count, and PBR settings."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["numpy", "Pillow", "requests", "torch", "pyhocon"]
+
+[project.urls]
+Repository = "https://github.com/Kazama-Suichiku/ComfyUI-Meshy"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/Kazama-Suichiku/ComfyUI-Meshy/wiki"
+"Bug Tracker" = "https://github.com/Kazama-Suichiku/ComfyUI-Meshy/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-Meshy"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
